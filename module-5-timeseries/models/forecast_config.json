@@ -1,0 +1,27 @@
+{
+  "client": "MT_200",
+  "freq": "h",
+  "horizon": 168,
+  "seasonal_period": 24,
+  "lags": [
+    1,
+    2,
+    3,
+    24,
+    25,
+    48,
+    168
+  ],
+  "rolling_windows": [
+    24,
+    168
+  ],
+  "strategy": "recursive",
+  "seed": 42,
+  "train_end": "2014-12-24 23:00:00",
+  "best_model": "GB recursive",
+  "best_model_file": "best_model.pkl",
+  "lowest_test_mase": "Медианный профиль",
+  "ets_sarima_multiplier": 1000,
+  "data_sha256": "b3e69b6224c9ecbcbf860203cd26e49cc2b4bdad21d8080e7e6bfc0afd645266"
+}

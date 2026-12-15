@@ -1,0 +1,13 @@
+{
+  "arimax_config.json": "393338d05136e23e435622ef7617623db0f7887a7b9b5b8a874fa875092fb961",
+  "arimax_params.json": "963bc93f8a00b5606ad30a41fcd3df9915ecdbe6ab4b1bfbf0959a65c8f0f82f",
+  "best_model.pkl": "c888a9824ef3f01dc2f62c750cb6e5384a326e0d99392199fde3fc9cbca6dbec",
+  "december_history.csv": "83f6b55bb79830800d534d135fc4384ee2588665c841a6279a1582058c368ca4",
+  "ets_model.pkl": "7827a2e2e45ac7a1c689bd78bfb78c38115297e7a57fa84ea252918799150b8a",
+  "feature_cols.json": "212b905c09aa7caf3bc5a7379c82052e298bc1a5ce400ebbc021939ae393079e",
+  "forecast_config.json": "871215a495a7acd2a58f0dd764434c9716124c3c32fa7e757a5ec9f3a54ffc91",
+  "gb_model.pkl": "c888a9824ef3f01dc2f62c750cb6e5384a326e0d99392199fde3fc9cbca6dbec",
+  "metrics.json": "7f75a3f221e7ab15d6d03766687cdf95d47fcc7953a79488dec3378147fa3525",
+  "sarima_model.pkl": "b5c9c76c6307f01cf8cfa5165c61f9de0f794940cb24dab435694b34fe7ce0a0",
+  "train_history.npy": "4c9b976a4374317db4b9fd3676b5c8adbb3dbdd78de03afab30cb55fca2b06a0"
+}
